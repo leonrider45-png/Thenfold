@@ -1,4 +1,5 @@
 # Thenfold
+**A quick note for myself: Thenfold uses an interesting diff architecture, a kind of hybrid architecture that I will examine in more detail in the near future.**
 
 ![Java](https://img.shields.io/badge/Language-Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
